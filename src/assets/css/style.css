@@ -36,7 +36,6 @@ Import fonts
 */
 
 /* load Open Sans Font from local */
-@import url(../fonts/font.css);
 
 /***
 Reset and overrides  
@@ -1274,21 +1273,18 @@ Portlets
 
 .portlet > .portlet-title > .tools > a.remove {
   margin-bottom: 2px;
-  background-image:url(../img/portlet-remove-icon.png);
   background-repeat: no-repeat;
   width: 11px;
 }
 
 .portlet > .portlet-title > .tools > a.config {
   margin-bottom: 2px;
-  background-image:url(../img/portlet-config-icon.png);
   background-repeat: no-repeat;
   width: 12px;
 }
 
 .portlet > .portlet-title > .tools > a.reload {
   margin-bottom: 2px;
-  background-image:url(../img/portlet-reload-icon.png);
   width: 13px;
 }
 
@@ -1300,7 +1296,6 @@ Portlets
 
 .portlet > .portlet-title > .tools > a.collapse {
   margin-bottom: 2px;
-  background-image:url(../img/portlet-collapse-icon.png);
   width: 14px;
 }
 
@@ -1464,7 +1459,6 @@ Solid colored portlet
 Box portlet
 ***/
 
-
 .portlet.box {
    padding:0px !important
 }
@@ -1481,31 +1475,6 @@ Box portlet
 
 .portlet.box > .portlet-title > .tools {
   margin-top: 3px;
-}
-
-.portlet.box > .portlet-title > .tools > a.remove, 
-.portlet.solid > .portlet-title > .tools > a.remove {
-  background-image:url(../img/portlet-remove-icon-white.png);
-}
-
-.portlet.box > .portlet-title > .tools > a.config,
-.portlet.solid > .portlet-title > .tools > a.config {
-  background-image:url(../img/portlet-config-icon-white.png);
-}
-
-.portlet.box > .portlet-title > .tools > a.reload,
-.portlet.solid > .portlet-title > .tools > a.reload {
-  background-image:url(../img/portlet-reload-icon-white.png);
-}
-
-.portlet.box > .portlet-title > .tools > a.expand,
-.portlet.solid > .portlet-title > .tools > a.expand {
-  background-image:url(../img/portlet-expand-icon-white.png);
-}
-
-.portlet.box > .portlet-title > .tools > a.collapse,
-.portlet.solid > .portlet-title > .tools > a.collapse {
-  background-image:url(../img/portlet-collapse-icon-white.png);
 }
 
 /* portlet buttons */
